@@ -1,0 +1,287 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.continer{
+    width: 1280px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+ul{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+h4 {
+   text-align: center;
+   padding: 10px;
+   align-items: center;
+}
+
+header {
+     background-color: blue;
+}
+
+.nav-links{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 15px;
+}
+
+
+.heros h1{
+    font-size: 57px;
+    padding-bottom: 22px;
+    color: #3C4043;
+}
+
+.heros p{
+    font-size: 20px;
+    color: #3C4043;
+    padding-bottom: 22px;
+}
+
+.heros button{
+    padding: 10px;
+    border-radius: 20px;
+    background-color: transparent;
+    color: #3C4043;
+}
+
+.infos{
+    margin-top: -490px;
+    padding: 60px;
+}
+
+.heros h3{
+    padding-top: 20px;
+    font-size: 25px;
+    color: #3C4043;
+}
+
+.project-cards{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 50px;
+   
+}
+
+.project-card img{
+     width: 100%;
+    height: 200%;
+    border: 2px solid #3C4043;
+    width: 200px;
+    margin-top: 50px;
+    border-radius: 20px;
+    background-color: transparent;
+}
+
+.project-card h2{
+    font-size: 20px;
+    text-align: center;
+    padding: 20px;
+}
+
+.pictures-img{
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.pictures-info h1{
+    color: #3C4043;
+    padding-bottom: 20px;
+    font-size: 50px;
+}
+
+.pictures-info p{
+        color: #3C4043;
+    padding-bottom: 20px;
+    font-size: 30px;
+}
+
+.pictures-info{
+    border: 5px solid rgb(147, 147, 147);
+    padding: 45px;
+    border-radius: 30px;
+}
+
+
+.card{
+        margin-top: 100px;
+    border: 5px solid #3c404356;
+    width: 550px;
+    border-radius: 40px;
+    text-align: center;
+    align-items: center;
+    justify-content: space-between;
+    background-color: antiquewhite;
+}
+
+.card img{
+padding-bottom: 40px;
+width: 300px;
+padding-top: 40px;
+}
+
+.card p{
+    padding-top: 35px;
+    padding-bottom: 10px;
+    font-size: 20px;
+    color: #3C4043;
+}
+
+
+.card h2{
+     padding-top: 35px;
+    padding-bottom: 20px;
+    font-size: 50px;
+    color: #3C4043;
+}
+
+.card button{
+    padding: 20px;
+    border-radius: 20px;
+    background-color: transparent;
+    color: #000000;
+}
+
+.cards{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.info-img {
+    display: flex;
+    align-items: center;
+    padding-top: 50px;
+justify-content: space-between;
+gap: 40px;
+margin-bottom: 40px;
+}
+
+.info-img img{
+    border-radius: 20px;
+border: 5px solid black;
+}
+
+.shop-h1{
+    text-align: center;
+    padding: 50px;
+    font-size: 54px;
+}
+
+.shop-cards{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.shop-card h6{
+    text-align: center;
+}
+
+.keep-card{
+    padding: 60px;
+ border: 5px solid black;
+height: 650px;
+ text-align: center;
+ border-radius: 60px;
+ background-color: #c0c5c9;
+}
+
+.keep-card img{
+    border-radius: 30px;
+    padding-top: 30px;
+}
+
+.keep-cards{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px;
+    gap: 30px;
+}
+
+.keep-card h2{
+    font-size: 40px;
+    padding: 20px;
+}
+
+.keep-card button{
+    padding: 20px;
+    border-radius: 20px;
+    background-color: transparent;
+color: #000000;
+}
+
+.infos-title h1{
+  padding: 20px;
+  font-size: 50px;
+}
+
+.infos-title p{
+  padding: 20px;
+  font-size: 20px;
+}
+
+.infos-title button{
+  padding: 20px;
+  border-radius: 30px;
+  align-items: center;
+  background-color: transparent;
+}
+
+.images1{
+    display: flex;
+    padding: 40px;
+align-items: center;
+}
+
+.uptadet{
+    text-align: center;
+    padding: 30px;
+}
+
+.uptadet h1{
+    font-size: 50px;
+    padding-top: 20px;
+      padding-bottom: 20px;
+}
+
+.uptadet button{
+    padding: 20px;
+    background-color: transparent;
+    border-radius: 20px;
+  margin-bottom: 10px;
+}
+
+.uptadet p{
+    color: blue;
+    font-size: 21px;
+}
+
+
+.navbar{
+    display: flex;
+}
+
+.nav-links1{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 30px;
+}
